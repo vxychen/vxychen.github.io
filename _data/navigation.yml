@@ -3,8 +3,11 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "Students"
+    url: /students/
+
   - title: "Teaching"
     url: /teaching/  
-    
+
   - title: "Service & Activities"
     url: /service-activity/
